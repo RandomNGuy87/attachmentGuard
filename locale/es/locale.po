@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+
+msgid "plugins.generic.attachmentGuard.displayName"
+msgstr "Attachment Guard (filtro de adjuntos)"
+
+msgid "plugins.generic.attachmentGuard.description"
+msgstr "Rechaza, al enviar, archivos con código ejecutable: programas, Office con macros y PDF con JavaScript. Vale para autores, evaluadores y editores. No es un antivirus."
+
+msgid "plugins.generic.attachmentGuard.refused.program"
+msgstr "Este archivo es un programa o contiene uno, y no puede enviarse. Envíe el texto en Word (.docx) o en PDF. (Código: F1)"
+
+msgid "plugins.generic.attachmentGuard.refused.macro"
+msgstr "Este archivo contiene macros o está en un formato que las admite, y no puede enviarse. En Word, use \"Guardar como\", elija \"Documento de Word (.docx)\" y envíe el nuevo archivo. (Código: F2)"
+
+msgid "plugins.generic.attachmentGuard.refused.archive"
+msgstr "No se aceptan archivos comprimidos (.zip, .rar y otros). Envíe cada documento por separado, en Word (.docx) o en PDF. (Código: F3)"
+
+msgid "plugins.generic.attachmentGuard.refused.locked"
+msgstr "Este archivo está protegido con contraseña. Quite la contraseña y envíelo de nuevo. (Código: F4)"
+
+msgid "plugins.generic.attachmentGuard.refused.active"
+msgstr "Este archivo contiene comandos automáticos y no puede enviarse. Ábralo, use \"Imprimir\" y \"Guardar como PDF\", y envíe el nuevo archivo. (Código: F5)"
+
+msgid "plugins.generic.attachmentGuard.refused.remote"
+msgstr "Este archivo busca contenido en internet al abrirse y no puede enviarse. Copie el texto en un documento nuevo de Word (.docx) y envíe ese archivo, o envíelo en PDF. (Código: F6)"

@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "plugins.generic.attachmentGuard.displayName"
+msgstr "Attachment Guard"
+
+msgid "plugins.generic.attachmentGuard.description"
+msgstr "Refuses, on upload, files with executable code: programs, Office files with macros and PDF files with JavaScript. Applies to authors, reviewers and editors. It is not an antivirus."
+
+msgid "plugins.generic.attachmentGuard.refused.program"
+msgstr "This file is a program or contains one, and cannot be uploaded. Please send the text as Word (.docx) or PDF. (Code: F1)"
+
+msgid "plugins.generic.attachmentGuard.refused.macro"
+msgstr "This file contains macros or is in a format that allows them, and cannot be uploaded. In Word, use \"Save as\", choose \"Word Document (.docx)\" and upload the new file. (Code: F2)"
+
+msgid "plugins.generic.attachmentGuard.refused.archive"
+msgstr "Compressed files (.zip, .rar and others) are not accepted. Please upload each document separately, as Word (.docx) or PDF. (Code: F3)"
+
+msgid "plugins.generic.attachmentGuard.refused.locked"
+msgstr "This file is password protected. Please remove the password and upload it again. (Code: F4)"
+
+msgid "plugins.generic.attachmentGuard.refused.active"
+msgstr "This file contains automatic commands and cannot be uploaded. Open it, use \"Print\" and \"Save as PDF\", and upload the new file. (Code: F5)"
+
+msgid "plugins.generic.attachmentGuard.refused.remote"
+msgstr "This file loads content from the internet when opened and cannot be uploaded. Copy the text into a new Word document (.docx) and upload that file, or upload a PDF. (Code: F6)"
